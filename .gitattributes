@@ -7,5 +7,6 @@
 # Keep these byte for byte
 board/production/** -text
 *.step -text -diff
+*.stp -text -diff
 *.stl binary
 *.dxf -text -diff

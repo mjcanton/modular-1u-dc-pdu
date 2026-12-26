@@ -2,22 +2,33 @@
 
 A DC power distribution unit for 10-inch racks or the desktop. Each board takes DC from one enclosed power supply and feeds three fused, switched, lit barrel-jack outputs. The enclosure holds two supplies and two boards, so one unit can deliver two voltages.
 
-## Board versions
+## Navigating the Repo
+| Folder | Holds |
+|---|---|
+| `board/` | KiCad project files, parts library, and PCB production files |
+| `cad/` | 3D printed parts (e.g. enclosure, faceplates) and rack ears |
+| `docs/` | Wiring, build guide, full parts list, images |
+
+## PDU Board Versions
 | Version | Voltage | Input | Outputs |
 |---|---|---|---|
 | V1 | 5-12 V DC | 10 A max per board | 3, 5.5 x 2.1 mm, center positive, mini blade fuse, 5 A max each |
 
-**Do not run V1 at 24 V.** Its LED resistors would overheat.
+## Enclosure
+The 3D printed enclosure can sit on a bench top, or, it can be incorporated directly into a 10in rack on a rack shelf or mounted directly with the optional rack ears. It is confirmed to fit GeeekPi's shelf designed for their 10in racks.
 
-## What's here
-| Folder | Holds |
+The enclosure should be 3D printed with PETG, ABS, ASA, or any other high-temperature filament to prevent thermal deformation. UL-rated Flame Retardant filaments are encouraged.
+
+### Power Supply Support
+The enclosure is designed around Mean Well's LRS series of power supplies. Compatibility is listed below.
+
+| Supply 1 (Left) | Supply 2 (Right) |
 |---|---|
-| `board/` | KiCad project, parts library, files sent to the board house |
-| `cad/` | Enclosure, faceplates and rack ears: STEP, STL, DXF, drawings |
-| `docs/` | Wiring, build guide, full parts list, images |
+| Mean Well LRS-35 or LRS-50 | Mean Well LRS-35, LRS-50, LRS-75, or LRS-100|
 
 ## Warning
-The enclosure contains mains wiring. Mains voltage can kill. Unplug the unit before opening it, ground both power supply cases, and fit terminal covers.
+The enclosure contains mains wiring. Mains voltage can kill. Unplug the unit before opening it, ground both power supply cases, and fit terminal covers over terminals after installation is complete.
 
-## Credits
-The switch footprint `SW_100SP1T2B4M7QE` comes from SnapMagic, CC BY-SA 4.0 with Design Exception 1.0.
+## Disclaimer
+If you build, modify, or use this project, you do so entirely at your own risk. The author provides these files without any warranty or guarantee of safety, reliability, or fitness for any particular purpose, and accepts no liability for any damage, injury, loss, or other consequences resulting from their use.
+
