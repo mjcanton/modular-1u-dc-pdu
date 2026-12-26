@@ -52,4 +52,8 @@ The enclosure contains mains wiring. Mains voltage can kill. Unplug the unit bef
 If you build, modify, or use this project, you do so entirely at your own risk. The author provides these files without any warranty or guarantee of safety, reliability, or fitness for any particular purpose, and accepts no liability for any damage, injury, loss, or other consequences resulting from their use.
 
 ## License
-Placeholder
+Copyright (c) 2026 mjcanton. Licensed under the [CERN Open Hardware Licence Version 2 - Strongly Reciprocal](LICENSE) (CERN-OHL-S-2.0).
+
+You can build, change and sell this design. If you share or sell a version of it, you must make its complete design files available under the same license.
+
+Third-party files keep their own licenses. See [`board/README.md`](board/README.md).
