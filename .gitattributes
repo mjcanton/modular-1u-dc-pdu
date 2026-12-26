@@ -1,0 +1,11 @@
+* text=auto
+*.kicad_pro text eol=lf
+*.kicad_sch text eol=lf
+*.kicad_pcb text eol=lf
+*.kicad_mod text eol=lf
+*.kicad_sym text eol=lf
+# Keep these byte for byte
+board/production/** -text
+*.step -text -diff
+*.stl binary
+*.dxf -text -diff

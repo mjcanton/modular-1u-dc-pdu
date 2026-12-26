@@ -1,0 +1,8 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"D1, D2, D3",LED_Dialight_551-xx07_Horizontal,3,WP934CB/GD,C7425376
+D4,LED_Dialight_551-xx07_Horizontal,1,WP934CB/YD,C17238544
+"F1, F2, F3",Fuseholder_Blade_Mini_Keystone_3568,3,Keystone 3568,C5249699
+J1,TerminalBlock_WAGO_2601-1102,1,WAGO 2601-1102,C7509568
+"J2, J3, J4",BarrelJack_PJ-102AH,3,Barrel_Jack_Switch,C3096093
+"R1, R2, R3, R4",1206,4,1k,C4410
+"SW1, SW2, SW3",SW_100SP1T2B4M7QE,3,SW_SPDT,C496157

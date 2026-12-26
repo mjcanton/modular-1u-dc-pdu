@@ -1,0 +1,28 @@
+# KiCad: per-PC settings, locks, backups, automatic history
+.history/
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+*.bak
+*-bak
+*.tmp
+fp-info-cache
+
+# Kept on the PC, not uploaded
+datasheets/
+board/lib/100SP1T2B4M7QE/
+board/lib/3d/100SP1T2B4M7QE.step
+board/*.step
+
+# Native Inventor files stay in the CAD library
+*.ipt
+*.iam
+*.idw
+*.ipn
+*.ipj
+OldVersions/
+
+# Windows
+Thumbs.db
+desktop.ini
