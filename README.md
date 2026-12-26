@@ -14,6 +14,10 @@ A DC power distribution unit for 10-inch racks or the desktop. Each board takes 
 |---|---|---|---|
 | V1 | 5-12 V DC | 10 A max per board | 3, 5.5 x 2.1 mm, center positive, mini blade fuse, 5 A max each |
 
+For V1 boards, use the 5 V or 12 V power supplies only. **Do not run V1 at 24 V**: its LED resistors will overheat.
+
+Some 5 V models (LRS-50, LRS-75, LRS-100) can supply more than the board's 10 A limit. Size the output fuses to keep the total under 10 A.
+
 ## Enclosure
 The 3D printed enclosure can sit on a bench top, or, it can be incorporated directly into a 10in rack on a rack shelf or mounted directly with the optional rack ears. It is confirmed to fit GeeekPi's shelf designed for their 10in racks.
 
