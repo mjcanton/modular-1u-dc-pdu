@@ -2,7 +2,7 @@
 
 A DC power distribution unit for 10-inch racks or the desktop. Each board takes DC from one enclosed power supply and feeds three fused, switched, lit barrel-jack outputs. The enclosure holds two supplies and two boards, so one unit can deliver two voltages.
 
-![Front view of the PDU assembly](docs/images/assembly_front.png)
+![Front view of the PDU assembly](docs/images/assembly_front - cropped.png)
 
 ## Navigating the Repo
 | Folder | Holds |
