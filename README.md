@@ -8,7 +8,7 @@ A DC power distribution unit for 10-inch racks or the desktop. Each board takes 
 | Parameter | Description |
 |---|---|
 | Form Factor | 10in Rack - 1U, or benchtop |
-| Dimensions (mm) | Main Enclosure: 202 Width x 43 Height x 202 Depth |
+| Dimensions (mm) | Main Enclosure: 212 Width x 43 Height x 202 Depth |
 | AC Input | 120 or 240 V AC with fused IEC 320-C14 inlet |
 | DC Supply | (2) slots, 5 or 12 V DC each. Slot 1: 35-50 W. Slot 2: 35-100 W|
 | DC Outputs | (3) switched, fused outlets per supply, 5.5 x 2.1mm barrel jacks. 5A MAX per output, each PDU board can handle 10A MAX on input. |
