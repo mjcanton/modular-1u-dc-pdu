@@ -1,5 +1,8 @@
 # Modular 1U DC PDU
 
+> [!WARNING]
+> **Work in progress.** This project is new, and V1 has not been built or tested yet. Build at your own risk.
+
 ![Front view of the PDU assembly](docs/images/assembly_front_cropped.png)
 
 A DC power distribution unit for 10-inch racks or the desktop. Each board takes DC from one enclosed power supply and feeds three fused, switched, lit barrel-jack outputs. The enclosure holds two supplies and two boards, so one unit can deliver two voltages.
@@ -52,4 +55,4 @@ The enclosure contains mains wiring. Mains voltage can kill. Unplug the unit bef
 If you build, modify, or use this project, you do so entirely at your own risk. The author provides these files without any warranty or guarantee of safety, reliability, or fitness for any particular purpose, and accepts no liability for any damage, injury, loss, or other consequences resulting from their use.
 
 ## License
-Placeholder
+[CERN Open Hardware Licence v2 - Strongly Reciprocal (CERN-OHL-S)](LICENSE)
