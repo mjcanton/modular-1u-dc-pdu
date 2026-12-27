@@ -18,15 +18,15 @@ Only basic tools are required for this build. This guide assumes you are purchas
 ## Preparing the 3D printed parts.
 The printed parts which make up the enclosure should be printed with PETG, ABS, ASA, or any other high-temperature filament to prevent thermal deformation. UL-rated Flame Retardant filaments are encouraged. Print each of the parts listed in the table below.
 
-> [!NOTE] To Do:
-> - Update BOM Below with Power Supply Terminal Cover Parts
+> [!NOTE]
+> To Do: Update BOM Below with Power Supply Terminal Cover Parts
 
 | # | Description | Qty | File Name |
 |---|---|---|---|
 | 1 | Enclosure base | 1 | `enclosure_base.stl` |
 | 2 | Enclosure lid | 1| `enclosure_lid.stl` |
 | 3 | Inlet cover | 1 | `mains_inlet_receiver.stl` |
-| 4 | Faceplate | 1 |  `face_plate_-_x-x.stl` match your supply voltage |
+| 4 | Faceplate | 1 |  `face_plate_x-x.stl` match your supply voltage |
 | 5 | Power supply terminal cover 1 | 1 | **FILE TBD** |
 | 6 | Power supply terminal cover 2 | 1 | **FILE TBD** |
 
@@ -39,7 +39,7 @@ There are several different variants of the front panel available, depending on 
 
 #### Slicer Tips for Front Panel
 Getting the front panel text to print cleanly can be challenging. The following slicer settings may improve your results. I use SuperSlicer, but the same principles apply to other slicers.
-- Use variable-width perimeters to eliminate gap fill (e.g. Arachne `minimum perimiter width` to 70% in SuperSlicer)
+- Use variable-width perimeters to eliminate gap fill (e.g. Arachne `minimum perimeter width` to 70% in SuperSlicer)
 - Only one perimeter on top surfaces, minimum width 0
 - If you don't have a printer which natively does color changing, program a color change via a pause on the last layer (M600 or similar)
 - Use a skirt with the same maximum height as the faceplate to prevent leak/ooze at color swap
@@ -128,7 +128,7 @@ The schematic below illustrates the completed mains electrical circuit. Verify a
 Each PDU board normally gets its own dedicated power supply; this guide outlines this process. Optionally, only one supply can be used to feed both boards if it has enough current for all of the connected devices. In that case, both boards run at the same voltage.
 
 1. Measure and cut a `+` and a `-` wire for each board, long enough to reach its supply. 
-2. Strip one end and crimp a spade fork terminal on each wire. Connect the `+` wire to `+V` terminal on the power supply and the `-` wire to `-V` terminal on the power supply. After securing, tug each wire to ensure they are securly fastened to the supply.
+2. Strip one end and crimp a spade fork terminal on each wire. Connect the `+` wire to `+V` terminal on the power supply and the `-` wire to `-V` terminal on the power supply. After securing, tug each wire to ensure they are securely fastened to the supply.
 3. Next, measure, strip, and install the PDU end. Trim any excess length and strip the wire jacket about 8-9 mm. Keep the DC wires away from the mains wires when possible.
 4. Lift the levers on the PDU inlet, insert the wires and close the levers. Seen from the front, `-` is the outer (right) terminal and `+` is the inner (left) terminal. Verify with the markings on the board. Tug each wire to check it is secure.
 
@@ -167,8 +167,8 @@ Verify no mains wire is shorted. Both probes go on the inlet pins, with the inle
 ### Install the Terminal Covers
 Fit a cover over the terminals of both supplies. They are required to mitigate the risk of unintended contact with mains power; the lid vents sit above the mains terminals.
 
-> [!NOTE] To Do:
-> - Add images of installed terminal covers
+> [!NOTE] 
+> To Do: Add images of installed terminal covers
 
 ### Install the Lid
 Fasten with six M3x6 flat head screws. If you are rack mounting, attach each ear with three M3x6 button head screws.
@@ -178,15 +178,15 @@ Fasten with six M3x6 flat head screws. If you are rack mounting, attach each ear
 > These steps apply mains voltage to the system for the first time. As a reminder, **Mains voltage can kill.** Always keep the lid on and unplug the cord before opening it.
 
 ### Verify the Supply Voltage
-1. With nothing plugged into the PDU outputs, plug in the mains power cord and, and flip the rear switch on. Both yellow `IN` lights on the front of the PDU faceplate should come on. 
+1. With nothing plugged into the PDU outputs, plug in the mains power cord, and flip the rear switch on. Both yellow `IN` lights on the front of the PDU faceplate should come on. 
  
 > [!Note]
-> If one stays dark, switch off mains power, unplug the mains power cord, open the enclosure, and check that board's `+` and `-` wires are wired correctly and securely fasatened.
+> If one stays dark, switch off mains power, unplug the mains power cord, open the enclosure, and check that board's `+` and `-` wires are wired correctly and securely fastened.
 
 2. Switch on one output at a time and measure at its jack. The center is positive. Expect 4.9-5.1 V or 11.9-12.1 V.
 
-> [!Note] To Do
-> - Add instructions for adjusting a power supply voltage
+> [!Note] 
+> To Do: Add instructions for adjusting a power supply voltage
 
 ### Test the Outputs and Indicator LEDs
 1. Each green light should follow its switch. A dark light with the switch on means a blown fuse or no input.
