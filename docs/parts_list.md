@@ -1,5 +1,5 @@
 # Parts List
-The parts listed below are verified for `V1`. Quantities are for one complete unit with two supplies and two boards.
+The parts listed below are selected for `V1`. Quantities are for one complete unit with two supplies and two boards.
 
 ## Purchased Parts
 | # | Description | Mfr | Mfr # | Qty | Notes |
@@ -15,7 +15,7 @@ The parts listed below are verified for `V1`. Quantities are for one complete un
 | 9 | M3x0.5x6 Flat Head Cap Screw | Bolt Depot | 7212 | 12 |  |
 | 10 | M3x0.5 5.59 OD Threaded Heatset Insert  | iNiTEQ | 810673030316 | 12 | Other sizes may require holes to be adjusted |
 | 11 | Conn Spade Terminal, 14-16AWG #6 | Molex | 0190990027 | 10 | Power Supply terminals | 
-| 12 | Conn QC Female, 14-16AWG 0.187x0.32 | Molex | 0190030056 | 8 | Inlet terminals |
+| 12 | Conn QC Female, 14-16AWG 0.187x0.032 | Molex | 0190030056 | 8 | Inlet terminals |
 | 13 | Wire, 16AWG stranded | - | - |*| Rated for mains voltage; follow your local wiring color code |
 | 14 | Power cord, IEC C13 | - | - | 1 | To suit your outlet |
 
@@ -28,7 +28,7 @@ The parts listed below are verified for `V1`. Quantities are for one complete un
 | 18 | Enclosure lid | 3D printed | 1 | `enclosure_lid.stl` |
 | 19 | Inlet cover | 3D printed | 1 | `mains_inlet_receiver.stl` |
 | 20 | Faceplate | 3D printed | 1 | Choose  `face_plate.stl` file that matches your voltages |
-| 21 | Power supply terminal covers | 3D printed | 2 | Can also be purchased |
+| 21 | Power supply terminal covers | 3D printed | 2 | Required; can also be purchased |
 
 ## PCB Parts Reference
 See the `bom.csv` in `board/production` for the parts list for each board.
