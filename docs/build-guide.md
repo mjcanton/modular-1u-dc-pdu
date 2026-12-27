@@ -2,7 +2,7 @@
 
 ## Materials and Tools
 Only basic tools are required for this build. This guide assumes you are purchasing the PDU pcb assembled - it does not cover how to solder your own PCB.
-- See [Parts List](docs/parts-list.md) for a full bill of materials
+- See [Parts List](parts-list.md) for a full bill of materials
 - Wire stripper / cutter / crimper tool for assembling spade connectors to wires
 - Soldering iron for heatset inserts
 - Multi-meter for checking continuity and setting supply voltage
@@ -71,11 +71,11 @@ Feed the line, neutral, and ground wires through the receiver, then press the in
 
 ## Wire Mains Power to the Power Supplies
 > [!WARNING]
-> The power cord should be **unplugged** will wiring mains power.
+> The power cord should be **unplugged** while wiring mains power.
 
 Use one 3-conductor Wago lever nut each for the line, neutral, and ground circuits. Each joins one wire from the mains inlet to one wire for each power supply. For example, line from the inlet, to the lever nut, and then one wire to `L` on each power supply.
 
-1. Strip the lever nut ends about 10-11 mm. Crimp a spade terminal on each supply end.
+1. Strip the lever nut ends about 11 mm. Crimp a spade terminal on each supply end.
 2. Connect each supply: Line to `L`, neutral to `N`, and ground to the ground symbol. **Each power supply must be grounded.**
 3. Tug each wire to check they are firmly seated. No bare copper should be visible.
 
@@ -100,8 +100,8 @@ Verify each wire from the inlet reaches both supplies. Repeat each row for **bot
 |---|---|---|---|
 | Line | `L` terminal on the power supply | On | Beep |
 | Line | `L` terminal on the power supply | Off | No beep |
-| Neutral | `N` terminal on powerthe supply | On | Beep |
-| Neutral | `N` terminal on powerthe supply | Off | No beep |
+| Neutral | `N` terminal on the power supply | On | Beep |
+| Neutral | `N` terminal on the power supply | Off | No beep |
 | Ground | Bare metal on the power supply case | On | Beep |
 | Ground | Bare metal on the power supply case | Off | Beep |
 
