@@ -3,7 +3,7 @@
 > [!WARNING]
 > **Work in progress.** This project is new, and V1 has not been built or tested yet. Build at your own risk.
 
-![Front view of the PDU assembly](docs/images/assembly_front_cropped.png)
+![Front view of the PDU assembly](docs/images/cad_renders/assembly_front_cropped.png)
 
 A DC power distribution unit for 10-inch racks or the desktop. Each board takes DC from one enclosed power supply and feeds three fused, switched, barrel-jack outputs. The enclosure holds two supplies and two boards, so one unit can deliver two voltages.
 
@@ -32,7 +32,7 @@ The 3D printed enclosure can sit on a benchtop, on a 10-inch rack shelf, or moun
 
 The enclosure should be 3D printed with PETG, ABS, ASA, or any other high-temperature filament to prevent thermal deformation. UL-rated Flame Retardant filaments are encouraged.
 
-![ISO view of the PDU assembly](docs/images/assembly_iso.png)
+![ISO view of the PDU assembly](docs/images/cad_renders/assembly_iso.png)
 
 ### Power Supply Support
 The enclosure is designed around Mean Well's LRS series of power supplies. Compatibility is listed below.
@@ -41,10 +41,10 @@ The enclosure is designed around Mean Well's LRS series of power supplies. Compa
 |---|---|
 | Mean Well LRS-35 or LRS-50 | Mean Well LRS-35, LRS-50, LRS-75, or LRS-100|
 
-![Internal view of the PDU assembly](docs/images/assembly_internal_2.png)
+![Internal view of the PDU assembly](docs/images/cad_renders/assembly_internal_2.png)
 
 ## Build It
-The [Parts List](docs/parts_list.md) and other helpful documentation can be found at under `docs/`.
+The [Parts List](docs/parts_list.md) and other helpful documentation can be found under `docs/`.
 
 ## Warning
 The enclosure contains mains wiring. Mains voltage can kill. Unplug the unit before opening it, ground both power supply cases, and fit the terminal covers before plugging it in.
