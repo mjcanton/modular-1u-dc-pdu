@@ -1,6 +1,11 @@
 # Build Guide
 
-## Materials and Tools
+## Before you Start
+
+> [!WARNING]
+> This project contains mains wiring. **Mains voltage can kill.** Following this guide does not guarantee your safety. Make sure you are qualified and comfortable to complete the work safely, or consult with a certified professional.
+
+### Required Materials and Tools
 Only basic tools are required for this build. This guide assumes you are purchasing the PDU pcb assembled - it does not cover how to solder your own PCB.
 - See [Parts List](parts-list.md) for a full bill of materials
 - Wire stripper / cutter / crimper tool for assembling spade connectors to wires
@@ -13,14 +18,17 @@ Only basic tools are required for this build. This guide assumes you are purchas
 ## Preparing the 3D printed parts.
 The printed parts which make up the enclosure should be printed with PETG, ABS, ASA, or any other high-temperature filament to prevent thermal deformation. UL-rated Flame Retardant filaments are encouraged. Print each of the parts listed in the table below.
 
+> [!NOTE] To Do:
+> - Update BOM Below with Power Supply Terminal Cover Parts
+
 | # | Description | Qty | File Name |
 |---|---|---|---|
 | 1 | Enclosure base | 1 | `enclosure_base.stl` |
 | 2 | Enclosure lid | 1| `enclosure_lid.stl` |
 | 3 | Inlet cover | 1 | `mains_inlet_receiver.stl` |
-| 4 | Faceplate | 1 |  `face_plate-x-x.stl` match your supply voltage |
-| 5 | Power supply terminal cover 1 | 1 | ** FILE TBD ** |
-| 6 | Power supply terminal cover 2 | 1 | ** FILE TBD ** |
+| 4 | Faceplate | 1 |  `face_plate_-_x-x.stl` match your supply voltage |
+| 5 | Power supply terminal cover 1 | 1 | **FILE TBD** |
+| 6 | Power supply terminal cover 2 | 1 | **FILE TBD** |
 
 <img src="images/cad_renders/printed-parts.png" width="700">
 
@@ -29,12 +37,12 @@ There are several different variants of the front panel available, depending on 
 
 <img src="images/cad_renders/face-plates.png" width="700">
 
-#### Slicer Tips for Front
+#### Slicer Tips for Front Panel
 Getting the front panel text to print cleanly can be challenging. The following slicer settings may improve your results. I use SuperSlicer, but the same principles apply to other slicers.
-- Use variable-width perimeters to eliminate gap fill (e.g. Arachne at 70% in SuperSlicer)
-- Only one perimter on top surfaces, minimum width 0
+- Use variable-width perimeters to eliminate gap fill (e.g. Arachne `minimum perimiter width` to 70% in SuperSlicer)
+- Only one perimeter on top surfaces, minimum width 0
 - If you don't have a printer which natively does color changing, program a color change via a pause on the last layer (M600 or similar)
-- Use a skirt with the same maximuim height as the faceplate to prevent leak/ooze at color swap
+- Use a skirt with the same maximum height as the faceplate to prevent leak/ooze at color swap
 - Slow down top layer print speed, 15-20 mm/s
 
 ### Install Heat Set Inserts
@@ -50,7 +58,9 @@ Installing the inserts requires a soldering iron. For best results, use a solder
 <img src="images/assembly_photos/heat-set-inserts.jpg" width="700">
 
 ### Install the C14 Mains Inlet Receiver
-The C14 inlet sits within a receiver which is mounted to the enclosure base. The receiver slides into the rear of the enclosure, and it is secured with two M3 screws. Pay special attention to the orientation of the receiver. Do not over-tighten the M3 screws. Do not install the C14 inlet yet, **only install the 3D-printed receiver.**
+The C14 inlet sits within a receiver which is mounted to the enclosure base. The receiver slides into the rear of the enclosure, and it is secured with two M3x6 screws. **Do not use longer screws** or they will penetrate the bottom of the enclosure.
+
+Pay special attention to the orientation of the receiver. Do not over-tighten the M3 screws. Do not install the C14 inlet yet, **only install the 3D-printed receiver.**
 
 <img src="images/assembly_photos/inlet-receiver-installed.jpg" width="700">
 
@@ -73,7 +83,7 @@ Make two short jumpers with a female quick connector on each end. Measure and cu
 <img src="images/assembly_photos/c14-inlet-wired-2.jpg" alt="C14 mains inlet wired" width="700">
 
 
-Next, make three pigtails about 250mm (10in) long with female quick connectors on **one end only**. The other end will be stripped and installed to the Wago nut-lever splice connector at a later step. 
+Next, make three pigtails about 250mm (10in) long with female quick connectors on **one end only**. The other end will be stripped and installed to the Wago lever nut splice connector at a later step. 
 
 <img src="images/assembly_photos/c14-inlet-pigtails.jpg" width="700">
 
@@ -89,7 +99,7 @@ Slot 1 (left, seen from the front) fits an LRS-35 or LRS-50. Slot 2 fits an LRS-
 Fasten each supply from below with two M3x8 button head screws, using the pair of holes that lines up with your power supply. **Do not use longer screws**, they can reach the electronics inside.
 
 ## Install the PDU Boards
-Fasten each board with four M3x6 button head screws. Do not overtighten. Install a mini blade fuse for each output, **5 A max** per output. If you are using a supply rated 10 A or more (e.g. LRS-50-5, LRs-75-5, or LRS-100-5), use 3 A fuses on all three PDU outputs to stay under the PDU board's 10 A input limit.
+Fasten each board with four M3x6 button head screws. Do not overtighten. Install a mini blade fuse for each output, **5 A max** per output. If you are using a supply rated 10 A or more (e.g. LRS-50-5, LRS-75-5, or LRS-100-5), use 3 A fuses on all three PDU outputs to stay under the PDU board's 10 A input limit.
 
 > [!NOTE]
 > To Do: Add pictures of installed PDU with fuse installed
@@ -105,7 +115,7 @@ Use one 3-conductor Wago lever nut each for the line, neutral, and ground circui
 
 1. Trim excess wiring from C14 inlet if needed, and then strip the lever nut ends about 11 mm.
 2. Connect the C14 inlet wires to each lever nut
-3. Masure and cut wires to go from the lever nut to each power supply. Strip the lever nut ends about 11 mm and install.
+3. Measure and cut wires to go from the lever nut to each power supply. Strip the lever nut ends about 11 mm and install.
 4. Crimp spade terminals to each wire which goes to the power supplies.
 5. Connect each supply: Line to `L`, neutral to `N`, and ground to the `ground symbol`. **Each power supply must be grounded.**
 6. Tug each wire to check they are firmly seated. No bare copper should be visible.
@@ -115,11 +125,11 @@ The schematic below illustrates the completed mains electrical circuit. Verify a
 <img src="schematics/schematic-mains.svg">
 
 ## Wire DC Power to the PDU Boards
-Each PDU board gets its own input from one power supply. Technically, if you've only installed one power supply, you could wire to two separate boards, assuming your power supply has enough current capacity for the downstream loads.
+Each PDU board normally gets its own dedicated power supply; this guide outlines this process. Optionally, only one supply can be used to feed both boards if it has enough current for all of the connected devices. In that case, both boards run at the same voltage.
 
 1. Measure and cut a `+` and a `-` wire for each board, long enough to reach its supply. 
 2. Strip one end and crimp a spade fork terminal on each wire. Connect the `+` wire to `+V` terminal on the power supply and the `-` wire to `-V` terminal on the power supply. After securing, tug each wire to ensure they are securly fastened to the supply.
-3. Next, measure, strip, and install the PDU end. Trim any excess length and strip the wire jacket aviyt 8-9 mm. Keep the DC wires away from the mains wires when possible.
+3. Next, measure, strip, and install the PDU end. Trim any excess length and strip the wire jacket about 8-9 mm. Keep the DC wires away from the mains wires when possible.
 4. Lift the levers on the PDU inlet, insert the wires and close the levers. Seen from the front, `-` is the outer (right) terminal and `+` is the inner (left) terminal. Verify with the markings on the board. Tug each wire to check it is secure.
 
 **The board has no reverse-polarity protection.** The schematic below illustrates the DC electrical circuit for one supply. Verify all connections visually before moving to the next step. 
@@ -157,18 +167,26 @@ Verify no mains wire is shorted. Both probes go on the inlet pins, with the inle
 ### Install the Terminal Covers
 Fit a cover over the terminals of both supplies. They are required to mitigate the risk of unintended contact with mains power; the lid vents sit above the mains terminals.
 
-## Install the Lid
+> [!NOTE] To Do:
+> - Add images of installed terminal covers
+
+### Install the Lid
 Fasten with six M3x6 flat head screws. If you are rack mounting, attach each ear with three M3x6 button head screws.
 
 ## First Start
 > [!WARNING]
-> These steps apply mains voltage. **Mains voltage can kill.** Keep the lid on, and unplug the cord before opening it.
+> These steps apply mains voltage to the system for the first time. As a reminder, **Mains voltage can kill.** Always keep the lid on and unplug the cord before opening it.
 
 ### Verify the Supply Voltage
-1. With nothing plugged into the outputs, plug in the cord and switch on. Both yellow IN lights should come on. If not, switch off and unplug.
+1. With nothing plugged into the PDU outputs, plug in the mains power cord and, and flip the rear switch on. Both yellow `IN` lights on the front of the PDU faceplate should come on. 
+ 
+> [!Note]
+> If one stays dark, switch off mains power, unplug the mains power cord, open the enclosure, and check that board's `+` and `-` wires are wired correctly and securely fasatened.
+
 2. Switch on one output at a time and measure at its jack. The center is positive. Expect 4.9-5.1 V or 11.9-12.1 V.
 
-**TBD: adjusting a supply that is out of range**
+> [!Note] To Do
+> - Add instructions for adjusting a power supply voltage
 
 ### Test the Outputs and Indicator LEDs
 1. Each green light should follow its switch. A dark light with the switch on means a blown fuse or no input.
