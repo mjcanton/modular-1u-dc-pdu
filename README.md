@@ -44,15 +44,7 @@ The enclosure is designed around Mean Well's LRS series of power supplies. Compa
 ![Internal view of the PDU assembly](docs/images/cad_renders/assembly_internal_2.png)
 
 ## Build It
-The [Parts List](docs/parts-list.md) and other helpful documentation can be found under `docs/`.
-
-## Warning
-The enclosure contains mains wiring. Mains voltage can kill. Unplug the unit before opening it, ground both power supply cases, and fit the terminal covers before plugging it in.
-
-## Before First Power-Up
-- **Check polarity.** The board has no reverse-polarity protection. Swapped + and - wires at the input will reach your devices.
-- **Set the voltage.** Measure each supply with a multimeter and adjust it before connecting anything.
-- **Fit the fuses.** Each output takes a mini blade (ATM) fuse, 5 A max. Size it to the device.
+The [Parts List](docs/parts-list.md) and [Build Guide](docs/build-guide.md) can be found under `docs/`.
 
 ## Disclaimer
 If you build, modify, or use this project, you do so entirely at your own risk. The author provides these files without any warranty or guarantee of safety, reliability, or fitness for any particular purpose, and accepts no liability for any damage, injury, loss, or other consequences resulting from their use.
