@@ -47,7 +47,7 @@ The enclosure is designed around Mean Well's LRS series of power supplies. Compa
 The [Parts List](docs/parts-list.md) and [Build Guide](docs/build-guide.md) can be found under `docs/`.
 
 ## Disclaimer
-If you build, modify, or use this project, you do so entirely at your own risk. The author provides these files without any warranty or guarantee of safety, reliability, or fitness for any particular purpose, and accepts no liability for any damage, injury, loss, or other consequences resulting from their use.
+**This project contains mains wiring, and mains voltage can kill.** If you build, modify, or use this project, you do so entirely at your own risk. The author provides these files without any warranty or guarantee of safety, reliability, or fitness for any particular purpose, and accepts no liability for any damage, injury, loss, or other consequences resulting from their use.
 
 ## License
 [CERN Open Hardware Licence v2 - Strongly Reciprocal (CERN-OHL-S)](LICENSE)
