@@ -32,4 +32,14 @@ The parts listed below are selected for `V1`. Quantities are for one complete un
 | 22 | Power supply terminal covers | 3D printed | 2 | Required; can also be purchased |
 
 ## PCB Parts Reference
-See the `bom.csv` in `board/production` for the parts list for each board.
+Quantities are for **one board**. C1 and D5 are left empty on purpose.
+
+| Reference | Description | Mfr | Mfr # | JLCPCB # | Qty |
+|---|---|---|---|---|---|
+| D1-D3 | LED, green | Kingbright | WP934CB/GD | C7425376 | 3 |
+| D4 | LED, yellow | Kingbright | WP934CB/YD | C17238544 | 1 |
+| F1-F3 | Mini blade fuse holder | Keystone | 3568 | C5249699 | 3 |
+| J1 | Lever connector, 2-pole | WAGO | 2601-1102 | C7509568 | 1 |
+| J2-J4 | Barrel jack, 5.5 x 2.1 mm | Same Sky (CUI) | PJ-102AH | C3096093 | 3 |
+| R1-R4 | Resistor, 1 kΩ 1% 1/4 W, 1206 | UNI-ROYAL | 1206W4F1001T5E or equivalent | C4410 | 4 |
+| SW1-SW3 | Toggle switch, SPDT | Dailywell | 1MS1T2B4M7QES | C496157 | 3 |

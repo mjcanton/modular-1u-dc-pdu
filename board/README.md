@@ -43,7 +43,7 @@ One PDU unit needs up to two assembled PDU boards. The files in `production/` ar
 Any manufacturer that offers through-hole assembly, such as PCBWay, should be able to build this board.
 
 1. Upload `pdu.zip` and use the same board options as above.
-2. Make a BOM in the manufacturer's format, using the manufacturer's part numbers, not JLPCB's.
+2. Make a BOM in the manufacturer's format, using the manufacturer part numbers in [Parts List - PCB Parts Reference](../docs/parts-list.md#pcb-parts-reference).
 3. Send `positions.csv` as the centroid (pick and place) file. Reformat it if they ask.
 4. Tell them to leave C1 and D5 empty, and ask for a placement drawing or photo to approve before assembly.
 
