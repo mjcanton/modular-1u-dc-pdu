@@ -1,1 +1,3 @@
-Placeholder: Wiring, build guide, parts list, schematic PDF.
+# Documentation
+
+Documentation can be found here - parts list, schematics, photos, etc.
