@@ -44,7 +44,7 @@ The enclosure is designed around Mean Well's LRS series of power supplies. Compa
 ![Internal view of the PDU assembly](docs/images/cad_renders/assembly_internal_2.png)
 
 ## Build It
-The [Parts List](docs/parts_list.md) and other helpful documentation can be found under `docs/`.
+The [Parts List](docs/parts-list.md) and other helpful documentation can be found under `docs/`.
 
 ## Warning
 The enclosure contains mains wiring. Mains voltage can kill. Unplug the unit before opening it, ground both power supply cases, and fit the terminal covers before plugging it in.
