@@ -7,6 +7,8 @@ Only basic tools are required for this build. This guide assumes you are purchas
 - Soldering iron for heatset inserts
 - Multi-meter for checking continuity and setting supply voltage
 - Assorted allen keys
+- Assorted screwdrivers for power supply terminals and voltage adjustment
+- Optional: 5.5 x 2.1 mm male barrel plug with bare leads for measuring output voltage of PDU jacks
 
 ## Preparing the 3D printed parts.
 The printed parts which make up the enclosure should be printed with PETG, ABS, ASA, or any other high-temperature filament to prevent thermal deformation. UL-rated Flame Retardant filaments are encouraged. Print each of the parts listed in the table below.
@@ -50,55 +52,69 @@ It is recommended to  consult the manufacturer's documentation and verify contin
 
 <img src="schematics/c14-inlet-wiring-schematic.png" alt="C14 mains inlet schematic" width="600">
 
-Measure and cut wires to length, and assemble female quick connectors to each wire. Lightly pull on each crimped connector to check it has made a good connection. Assemble the `L` and `N` wire from the plug & fuse terminals to the switch terminals
+Make two short jumpers with a female quick connector on each end. Measure and cut wires to length, and assemble female quick connectors to each wire. Tug each crimp to check it has made a good connection. Assemble the `L` and `N` wire from the plug & fuse terminals to the switch terminals
 
 <img src="images/assembly_photos/c14-inlet-wired-2.jpg" alt="C14 mains inlet wired" width="600">
 
 ## Install the Power Supplies
 Slot 1 (left, seen from the front) fits an LRS-35 or LRS-50. Slot 2 fits an LRS-35, -50, -75 or -100. Face the terminals toward the rear.
 
+<img src="images/cad_renders/assembly_internal_2.png" width="600">
+
 Fasten each supply from below with two M3x8 button head screws, using the pair of holes that lines up. **Do not use longer screws**, they can reach the electronics inside.
 
 ## Install the PDU Boards
-1. Cut a + and a - wire for each board, long enough to reach its supply. Strip the board end 8-9 mm.
-2. Lift the levers, insert the wires and close the levers. Seen from the front, - is the outer (right) terminal and + is the inner one. Tug each wire.
-3. Fasten each board with four M3x6 button head screws. They thread directly into plastic, so stop when snug.
-4. Fit a mini blade fuse for each output, 5 A max. On a 5 V supply rated 10 A or more (LRS-50, -75, -100), use 3 A fuses on all three outputs to stay under the board's 10 A limit.
+Fasten each board with four M3x6 button head screws. Do not overtighten. Fit a mini blade fuse for each output, 5 A max. On a 5 V supply rated 10 A or more (LRS-50, -75, -100), use 3 A fuses on all three outputs to stay under the board's 10 A limit.
 
 ## Install the C14 Mains Inlet
-Feed the L, N and ground wires through the receiver, then press the inlet in from the rear until the clips lock. Check that no quick connector came loose.
+Feed the line, neutral, and ground wires through the receiver, then press the inlet in from the rear until the clips lock. Check that no quick connector came loose.
 
 ## Wire Mains Power to the Power Supplies
 > [!WARNING]
-> Keep the power cord unplugged and out of reach until the lid is on.
+> The power cord should be **unplugged** will wiring mains power.
 
-Use one 3-conductor lever nut each for L, N and ground. Each joins one wire from the inlet to one wire for each supply.
+Use one 3-conductor Wago lever nut each for the line, neutral, and ground circuits. Each joins one wire from the mains inlet to one wire for each power supply. For example, line from the inlet, to the lever nut, and then one wire to `L` on each power supply.
 
-1. Strip the lever nut ends 11 mm. Crimp a spade terminal on each supply end.
-2. Connect each supply: L to `L`, N to `N`, ground to the ground symbol. **Both grounds are required**, the supply cases are metal.
-3. Tug every wire. No bare copper should be visible.
+1. Strip the lever nut ends about 10-11 mm. Crimp a spade terminal on each supply end.
+2. Connect each supply: Line to `L`, neutral to `N`, and ground to the ground symbol. **Each power supply must be grounded.**
+3. Tug each wire to check they are firmly seated. No bare copper should be visible.
 
 ## Wire DC Power to the PDU Boards
+1. Cut a `+` and a `-` wire for each board, long enough to reach its supply. Strip the board end about 8-9 mm.
+2. Lift the levers on the PDU inlet, insert the wires and close the levers. Seen from the front, - is the outer (right) terminal and + is the inner one. Verify with the markings on the board. Tug each wire to check it is secure.
+
 Crimp a spade terminal on each wire and connect + to `+V` and - to `-V`. **The board has no reverse-polarity protection**, so trace each wire end to end. Keep the DC wires away from the mains wires.
 
-## Install the Terminal Covers
-Fit a cover over the terminals of both supplies. They are required: the lid vents sit above the mains terminals.
-
 ## Install the Face Plate
-Guide the switches, LEDs and jacks through the openings, then fasten with six M3x6 flat head screws. Stop when snug. Check that the voltage printed on each side matches the supply behind it.
+Guide the switches, LEDs and jacks through the openings on the faceplate, then fasten with six M3x6 flat head screws. Do not over-tighten. Check that the voltage printed on each side matches the supply behind it.
 
-## Check Before Power
-With the cord **unplugged**, the 5 A fuse fitted and the meter on continuity:
+## Check the Mains Wiring
+These checks confirm that line, neutral, and ground reach both power supplies, and that none of them are shorted together. Remember, the power cord should still be **unplugged. Do not plug in the unit until every check passes.**
 
-| Check | Switch | Expect |
+1. Set the multimeter to continuity and touch the probes together to confirm it beeps.
+2. Work through the tables below. The inlet pins are inside the socket where the cord plugs in. The middle pin is ground; line and neutral are marked on the back of the inlet.
+
+Verify each wire from the inlet reaches both supplies. Repeat each row for **both supplies**.
+
+| Inlet pin | Other probe | Inlet switch | Expect (Pass) |
+|---|---|---|---|
+| Line | `L` terminal on the power supply | On | Beep |
+| Line | `L` terminal on the power supply | Off | No beep |
+| Neutral | `N` terminal on powerthe supply | On | Beep |
+| Neutral | `N` terminal on powerthe supply | Off | No beep |
+| Ground | Bare metal on the power supply case | On | Beep |
+| Ground | Bare metal on the power supply case | Off | Beep |
+
+Verify no mains wire is shorted. Both probes go on the inlet pins, with the inlet switch in the on position.
+
+| Probe 1 | Probe 2 | Expect (Pass) |
 |---|---|---|
-| Inlet L pin to `L` on each supply | On | Beep |
-| Inlet N pin to `N` on each supply | On | Beep |
-| Same two checks | Off | No beep |
-| Inlet ground pin to bare metal on each supply case | Either | Beep |
-| L to N, L to ground, N to ground | On | No beep |
+| Line  | Neutral | No beep |
+| Line  | Ground | No beep |
+| Neutral | Ground | No beep |
 
-Do not continue until every check passes.
+### Install the Terminal Covers
+Fit a cover over the terminals of both supplies. They are required to mitigate the risk of unintended contact with mains power; the lid vents sit above the mains terminals.
 
 ## Install the Lid
 Fasten with six M3x6 flat head screws. If you are rack mounting, attach each ear with three M3x6 button head screws.
