@@ -10,7 +10,7 @@ The parts listed below are selected for `V1`. Quantities are for one complete un
 | 4 | Fuse 3A, Mini Blade (ATM) | Littelfuse Inc. | 0297003.WXNV | 6 | Up to 3 per board |
 | 5 | Power Supply, Slot 1 | Mean Well | LRS-35 or -50 | 1 | 5 V or 12 V DC variant, e.g. LRS-50-5 |
 | 6 | Power Supply, Slot 2 | Mean Well | LRS-35, -50, -75, or -100 | 1 | 5 V or 12 V DC variant, e.g. LRS-100-12 |
-| 7 | M3x0.5x6 Button Head Cap Screw | Bolt Depot | 7218 | 16 |  |
+| 7 | M3x0.5x6 Button Head Cap Screw | Bolt Depot | 7218 | 17 |  |
 | 8 | M3x0.5x8 Button Head Cap Screw | Bolt Depot | 7219 | 4 | For power supplies; **do not use longer screws** |
 | 9 | M3x0.5x6 Flat Head Cap Screw | Bolt Depot | 7212 | 12 |  |
 | 10 | M3x0.5 5.59 OD Threaded Heatset Insert  | iNiTEQ | 810673030316 | 12 | Other sizes may require holes to be adjusted |
@@ -23,7 +23,7 @@ The parts listed below are selected for `V1`. Quantities are for one complete un
 ## Manufactured Parts
 | # | Description | Recommended Mfr | Qty | Notes |
 |---|---|---|---|---|
-| 16 | Power Distribution PCB | JLCPCB | 2 | Does not come with fuse |
+| 16 | Power Distribution PCB | JLCPCB | 2 | See [ordering instructions](../board/README.md); Does not come with fuses |
 | 17 | Rack Ears | SendCutSend | 2 | 16ga (0.060in) mild steel |
 | 18 | Enclosure base | 3D printed | 1 | `enclosure_base.stl` |
 | 19 | Enclosure lid | 3D printed | 1 | `enclosure_lid.stl` |

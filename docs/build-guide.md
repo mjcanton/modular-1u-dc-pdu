@@ -30,12 +30,12 @@ The printed parts which make up the enclosure should be printed with PETG, ABS, 
 | 5 | Power supply terminal cover 1 | 1 | **FILE TBD** |
 | 6 | Power supply terminal cover 2 | 1 | **FILE TBD** |
 
-<img src="images/cad_renders/printed-parts.png" width="700">
+<img src="images/cad_renders/printed-parts.png" width="800">
 
 ### Printing the Front Panel
 There are several different variants of the front panel available, depending on which power supply voltages you select for your build. You may also elect to design your own front panel. For best results, print the raised lettering on the last layer with a color that contrasts with the base material.
 
-<img src="images/cad_renders/face-plates.png" width="700">
+<img src="images/cad_renders/face-plates.png" width="800">
 
 #### Slicer Tips for Front Panel
 Getting the front panel text to print cleanly can be challenging. The following slicer settings may improve your results. I use SuperSlicer, but the same principles apply to other slicers.
@@ -55,14 +55,17 @@ Installing the inserts requires a soldering iron. For best results, use a solder
 - (6) inserts are required for the enclosure lid.
 - (6) inserts are required to install the optional rack ears, (3) per side.
 
-<img src="images/assembly_photos/heat-set-inserts.jpg" width="700">
+<img src="images/assembly_photos/heat-set-inserts.jpg" width="800">
 
 ### Install the C14 Mains Inlet Receiver
-The C14 inlet sits within a receiver which is mounted to the enclosure base. The receiver slides into the rear of the enclosure, and it is secured with two M3x6 screws. **Do not use longer screws** or they will penetrate the bottom of the enclosure.
+The C14 inlet sits within a receiver which is mounted to the enclosure base. The receiver slides into the rear of the enclosure, and it is secured with (3) M3x6 screws, two on the base, and one on a tab on the side. **Do not use longer screws** or they will penetrate the bottom of the enclosure.
 
 Pay special attention to the orientation of the receiver. Do not over-tighten the M3 screws. Do not install the C14 inlet yet, **only install the 3D-printed receiver.**
 
-<img src="images/assembly_photos/inlet-receiver-installed.jpg" width="700">
+<img src="images/cad_renders/mains-inlet-receiver-installed.png" width="800">
+
+> [!Note]
+> The inlet receiver fits fairly snug withing the rear cutout. If it does not fit, do not force it. You may need to lightly sand the receiver depending on your printer's tolerences.
 
 ## Prepare the C14 Mains Inlet
 
@@ -70,31 +73,31 @@ Pay special attention to the orientation of the receiver. Do not over-tighten th
 
 The C14 inlet has a fuse drawer on the exterior face. Pull the drawer out and gently press the cartridge fuse into the drawer. The latch should firmly secure the fuse. Once the fuse is installed, close the drawer.
 
-<img src="images/assembly_photos/c14-inlet-fuse-drawer.jpg" width="700">
+<img src="images/assembly_photos/c14-inlet-fuse-drawer.jpg" width="800">
 
 ### Wire Line and Neutral
 
 It is recommended to consult the manufacturer's documentation and verify continuity of the pins prior to wiring. The image below shows which terminals get connected. The colors in the schematic are for illustrative purposes only - always follow your local wiring color codes.
 
-<img src="schematics/c14-inlet-wiring-schematic.png" width="700">
+<img src="schematics/c14-inlet-wiring-schematic.png" width="800">
 
 Make two short jumpers with a female quick connector on each end. Measure and cut wires to length, and assemble female quick connectors to each wire. Tug each crimp to check it has made a good connection. Assemble the `L` and `N` wire from the plug & fuse terminals to the switch terminals.
 
-<img src="images/assembly_photos/c14-inlet-wired-2.jpg" alt="C14 mains inlet wired" width="700">
+<img src="images/assembly_photos/c14-inlet-wired-2.jpg" alt="C14 mains inlet wired" width="800">
 
 
 Next, make three pigtails about 250mm (10in) long with female quick connectors on **one end only**. The other end will be stripped and installed to the Wago lever nut splice connector at a later step. 
 
-<img src="images/assembly_photos/c14-inlet-pigtails.jpg" width="700">
+<img src="images/assembly_photos/c14-inlet-pigtails.jpg" width="800">
 
 Install the ground, line, and neutral pigtails to the C14 inlet.
 
-<img src="images/assembly_photos/c14-inlet-wired-3.jpg" width="700">
+<img src="images/assembly_photos/c14-inlet-wired-3.jpg" width="800">
 
 ## Install the Power Supplies
 Slot 1 (left, seen from the front) fits an LRS-35 or LRS-50. Slot 2 fits an LRS-35, -50, -75 or -100. Face the terminals toward the rear.
 
-<img src="images/cad_renders/assembly_internal_2.png" width="700">
+<img src="images/cad_renders/assembly_internal_2.png" width="800">
 
 Fasten each supply from below with two M3x8 button head screws, using the pair of holes that lines up with your power supply. **Do not use longer screws**, they can reach the electronics inside.
 
@@ -122,7 +125,7 @@ Use one 3-conductor Wago lever nut each for the line, neutral, and ground circui
 
 The schematic below illustrates the completed mains electrical circuit. Verify all connections visually before moving to the next step.
 
-<img src="schematics/schematic-mains.svg">
+<img src="schematics/schematic-mains.svg" width="800">
 
 ## Wire DC Power to the PDU Boards
 Each PDU board normally gets its own dedicated power supply; this guide outlines this process. Optionally, only one supply can be used to feed both boards if it has enough current for all of the connected devices. In that case, both boards run at the same voltage.
@@ -134,7 +137,7 @@ Each PDU board normally gets its own dedicated power supply; this guide outlines
 
 **The board has no reverse-polarity protection.** The schematic below illustrates the DC electrical circuit for one supply. Verify all connections visually before moving to the next step. 
 
-<img src="schematics/schematic-simplified-dc.svg">
+<img src="schematics/schematic-simplified-dc.svg" width="800">
 
 ## Install the Face Plate
 Guide the switches, LEDs and jacks through the openings on the faceplate, then fasten with six M3x6 flat head screws. Do not over-tighten. Check that the voltage printed on each side matches the supply behind it.
