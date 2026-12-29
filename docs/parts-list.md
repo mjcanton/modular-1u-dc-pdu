@@ -29,7 +29,9 @@ The parts listed below are selected for `V1`. Quantities are for one complete un
 | 19 | Enclosure lid | 3D printed | 1 | `enclosure_lid.stl` |
 | 20 | Inlet cover | 3D printed | 1 | `mains_inlet_receiver.stl` |
 | 21 | Faceplate | 3D printed | 1 | Choose  `face_plate_xx.stl` file that matches your supply voltages |
-| 22 | Power supply terminal covers | 3D printed | 2 | Choose `terminal_cover_lrs-xx.stl` that matches your supplies
+| 22 | Power supply terminal covers | 3D printed | 2 | Choose  `terminal_cover_lrs-xx.stl` files that match your supplies |
+| 23 | Wago nut retainer | 3D printed | 1 | `wago-nut-retainer.stl` |
+
 ## PCB Parts Reference
 Quantities are for **one board**. C1 and D5 are left empty on purpose.
 

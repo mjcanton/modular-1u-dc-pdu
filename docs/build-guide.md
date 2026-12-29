@@ -24,9 +24,6 @@ Only basic tools are required for this build. This guide assumes you are purchas
 ## Preparing the 3D Printed Parts
 The printed parts which make up the enclosure should be printed with PETG, ABS, ASA, or any other high-temperature filament to prevent thermal deformation. UL-rated Flame Retardant filaments are encouraged. Print each of the parts listed in the table below.
 
-> [!NOTE]
-> To Do: Update BOM Below with Power Supply Terminal Cover Parts
-
 | # | Description | Qty | File Name |
 |---|---|---|---|
 | 1 | Enclosure base | 1 | `enclosure_base.stl` |
@@ -65,11 +62,11 @@ Installing the inserts requires a soldering iron. For best results, use a solder
 <img src="images/assembly_photos/heat-set-inserts.jpg" width="800">
 
 ### Install the C14 Mains Inlet Receiver
-The C14 inlet sits within a receiver which is mounted to the enclosure base. The receiver slides into the rear of the enclosure, and it is secured with (3) M3x6 screws, two on the base, and one on a tab on the side. **Do not use longer screws** or they will penetrate the bottom of the enclosure.
+The C14 inlet sits within a receiver which is mounted to the enclosure base. The receiver slides into the rear of the enclosure, and it is secured with (2) M3x6 screws through the base of the receiver. **Do not use longer screws** or they will penetrate the bottom of the enclosure.
 
 Pay special attention to the orientation of the receiver. Do not over-tighten the M3 screws. Do not install the C14 inlet yet, **only install the 3D printed receiver.**
 
-<img src="images/assembly_photos//inlet-receiver-installed.jpg" width="800">
+<img src="images/assembly_photos/inlet-receiver-installed.jpg" width="800">
 
 > [!Note]
 > The inlet receiver fits fairly snug within the rear cutout. If it does not fit, do not force it. You may need to lightly sand the receiver depending on your printer's tolerances.
@@ -119,7 +116,7 @@ Fasten each board with four M3x6 button head screws. Do not overtighten. Install
 > [!WARNING]
 > The power cord should be **unplugged** while wiring mains power.
 
-Use one 3-conductor Wago lever nut each for the line, neutral, and ground circuits. Each joins one wire from the mains inlet to one wire for each power supply.
+Use one 3-conductor Wago lever nut each for the line, neutral, and ground circuits. Each joins one wire from the mains inlet to one wire for each power supply. Be mindful of where the Wago lever nuts will rest once all wiring is complete when measuring and trimming wires to length.
 
 1. Trim excess wiring from C14 inlet if needed, and then strip the lever nut ends about 11 mm.
 2. Connect the C14 inlet wires to each lever nut
@@ -131,6 +128,9 @@ Use one 3-conductor Wago lever nut each for the line, neutral, and ground circui
 The schematic below illustrates the completed mains electrical circuit. Verify all connections visually before moving to the next step.
 
 <img src="schematics/schematic-mains.svg" width="800">
+
+7. Stack the three lever nuts flat near the inlet receiver and back wall, with the wires facing the front of the enclosure. Check that every lever is fully closed.
+8. Press the Wago nut retainer over the stack and fasten it with two M3x6 button head screws. **Do not use longer screws** or they will penetrate the bottom of the enclosure. Check that no wire is pinched.
 
 ## Wire DC Power to the PDU Boards
 Each PDU board normally gets its own dedicated power supply; this guide outlines this process. Optionally, only one supply can be used to feed both boards if it has enough current for all of the connected devices. In that case, both boards run at the same voltage.
@@ -153,7 +153,7 @@ Visually inspect all wiring. Double check that all connections are secure and ro
 These checks confirm that line, neutral, and ground reach both power supplies, and that none of them are shorted together. Remember, the power cord should still be **unplugged. Do not plug in the unit until every check passes.**
 
 1. Set the multimeter to continuity and touch the probes together to confirm it beeps.
-2. Work through the tables below. The inlet pins are inside the socket where the power cord plugs in. The middle pin is ground; line and neutral are marked on the back of the inlet.
+2. Work through the tables below. The inlet pins are inside the socket where the power cord plugs in. The middle pin is ground; line and neutral are marked on the back of the inlet as shown below.
 
 <img src="schematics/c14-inlet-pins-schematic.png" width="800">
 
