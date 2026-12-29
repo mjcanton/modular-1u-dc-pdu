@@ -95,14 +95,12 @@ Make two short jumpers with a female quick connector on each end. Measure and cu
 ### Wire Inlet Pigtails
 Next, make three pigtails about 250mm (10in) long with female quick connectors on **one end only**. The other end will be stripped and installed to the Wago lever nut splice connector at a later step. Install the ground, line, and neutral pigtails to the C14 inlet.
 
-<img src="images/assembly_photos/c14-inlet-pigtails.jpg" width="400">
-<img src="images/assembly_photos/c14-inlet-wired-3.jpg" width="400">
+<img src="images/assembly_photos/c14-inlet-pigtails.jpg" width="400"> <img src="images/assembly_photos/c14-inlet-wired-3.jpg" width="400">
 
 ### Install the C14 Mains Inlet
 Feed the loose line, neutral, and ground wires through the inlet receiver, then press the inlet in from the rear until the clips lock. Check that the quick connectors are still secure to the inlet terminals.
 
-<img src="images/assembly_photos/c14-inlet-installed-back.jpg" width="400">
-<img src="images/assembly_photos/c14-inlet-installed.jpg" width="400">
+<img src="images/assembly_photos/c14-inlet-installed-back.jpg" width="400"> <img src="images/assembly_photos/c14-inlet-installed.jpg" width="400">
 
 ## Install the Power Supplies
 Slot 1 (left, seen from the front) fits an LRS-35 or LRS-50. Slot 2 fits an LRS-35, -50, -75 or -100. Face the terminals toward the rear.
