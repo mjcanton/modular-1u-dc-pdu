@@ -10,7 +10,7 @@ The parts listed below are selected for `V1`. Quantities are for one complete un
 | 4 | Fuse 3A, Mini Blade (ATM) | Littelfuse Inc. | 0297003.WXNV | 6 | Up to 3 per board |
 | 5 | Power Supply, Slot 1 | Mean Well | LRS-35 or -50 | 1 | 5 V or 12 V DC variant, e.g. LRS-50-5 |
 | 6 | Power Supply, Slot 2 | Mean Well | LRS-35, -50, -75, or -100 | 1 | 5 V or 12 V DC variant, e.g. LRS-100-12 |
-| 7 | M3x0.5x6 Button Head Cap Screw | Bolt Depot | 7218 | 17 |  |
+| 7 | M3x0.5x6 Button Head Cap Screw | Bolt Depot | 7218 | 18 |  |
 | 8 | M3x0.5x8 Button Head Cap Screw | Bolt Depot | 7219 | 4 | For power supplies; **do not use longer screws** |
 | 9 | M3x0.5x6 Flat Head Cap Screw | Bolt Depot | 7212 | 12 |  |
 | 10 | M3x0.5 5.59 OD Threaded Heatset Insert  | iNiTEQ | 810673030316 | 12 | Other sizes may require holes to be adjusted |
@@ -28,9 +28,8 @@ The parts listed below are selected for `V1`. Quantities are for one complete un
 | 18 | Enclosure base | 3D printed | 1 | `enclosure_base.stl` |
 | 19 | Enclosure lid | 3D printed | 1 | `enclosure_lid.stl` |
 | 20 | Inlet cover | 3D printed | 1 | `mains_inlet_receiver.stl` |
-| 21 | Faceplate | 3D printed | 1 | Choose  `face_plate.stl` file that matches your voltages |
-| 22 | Power supply terminal covers | 3D printed | 2 | Required; can also be purchased |
-
+| 21 | Faceplate | 3D printed | 1 | Choose  `face_plate_xx.stl` file that matches your supply voltages |
+| 22 | Power supply terminal covers | 3D printed | 2 | Choose `terminal_cover_lrs-xx.stl` that matches your supplies
 ## PCB Parts Reference
 Quantities are for **one board**. C1 and D5 are left empty on purpose.
 

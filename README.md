@@ -3,9 +3,18 @@
 > [!WARNING]
 > **Work in progress.** This project is new, and V1 has not been built or tested yet. Build at your own risk.
 
-![Front view of the PDU assembly](docs/images/cad_renders/assembly_front_cropped.png)
+<img src="docs/images/cad_renders/assembly-front.png" width="800">
 
 A DC power distribution unit for 10-inch racks or the desktop. Each board takes DC from one enclosed power supply and feeds three fused, switched, barrel-jack outputs. The enclosure holds two supplies and two boards, so one unit can deliver two voltages.
+
+## How It Works
+Mains power enters through a fused, switched inlet and feeds two power supplies. Each supply converts it to 5 or 12 V DC for its own PDU board, and each board splits that into three outputs with their own fuse and switch.
+
+The two sides are independent after the inlet, so they can run at different voltages.
+
+<img src="docs/schematics/schematic-overview-simplified.svg" width="800">
+
+This is a simplified view: each line stands for a complete circuit, and ground is not shown. See the [Build Guide](docs/build-guide.md) for the full wiring schematics.
 
 ## Specification
 | Parameter | Description |
@@ -32,16 +41,16 @@ The 3D printed enclosure can sit on a benchtop, on a 10-inch rack shelf, or moun
 
 The enclosure should be 3D printed with PETG, ABS, ASA, or any other high-temperature filament to prevent thermal deformation. UL-rated Flame Retardant filaments are encouraged.
 
-![ISO view of the PDU assembly](docs/images/cad_renders/assembly_iso.png)
+<img src="docs/images/cad_renders/assembly-iso.png" width="800">
 
 ### Power Supply Support
 The enclosure is designed around Mean Well's LRS series of power supplies. Compatibility is listed below.
 
 | Supply 1 (Left) | Supply 2 (Right) |
 |---|---|
-| Mean Well LRS-35 or LRS-50 | Mean Well LRS-35, LRS-50, LRS-75, or LRS-100|
+| Mean Well LRS-35 or LRS-50 (Pictured) | Mean Well LRS-35, LRS-50, LRS-75, or LRS-100 (Pictured)|
 
-![Internal view of the PDU assembly](docs/images/cad_renders/assembly_internal_2.png)
+<img src="docs/images/cad_renders/assembly-internal-top-LRS50-LRS100-2.png" width="800">
 
 ## Build It
 The [Parts List](docs/parts-list.md) and [Build Guide](docs/build-guide.md) can be found under `docs/`.

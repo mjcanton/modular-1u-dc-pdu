@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1690 880" width="1690" height="880" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>System overview: mains inlet feeding two power supplies, each feeding one PDU board with three fused and switched outputs</title><rect width="1690" height="880" fill="#e6e6e6"/>
+<path d="M845,30 V850" stroke="#777" stroke-width="4" stroke-dasharray="16 12"/>
+<text x="815" y="62" font-size="30" text-anchor="end" font-weight="bold" fill="#e00000">Mains AC</text>
+<text x="875" y="62" font-size="30" text-anchor="start" font-weight="bold" fill="#222">Low-voltage DC</text>
+<rect x="265" y="350" width="370" height="180" rx="14" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<text x="450" y="398" font-size="28" text-anchor="middle" font-weight="bold" fill="#fff">C14 Mains Inlet</text>
+<path d="M205,460 H695" fill="none" stroke="#222" stroke-width="15" stroke-linejoin="round"/>
+<path d="M205,460 H695" fill="none" stroke="#e00000" stroke-width="10" stroke-linejoin="round"/>
+<path d="M745,270 H695 V650 H745" fill="none" stroke="#222" stroke-width="15" stroke-linejoin="round"/>
+<path d="M745,270 H695 V650 H745" fill="none" stroke="#e00000" stroke-width="10" stroke-linejoin="round"/>
+<circle cx="695" cy="460" r="11" fill="#e00000" stroke="#222" stroke-width="3"/>
+<rect x="45" y="410" width="160" height="100" rx="12" fill="#8b9096" stroke="#222" stroke-width="3"/>
+<text x="125" y="452" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">Power</text>
+<text x="125" y="487" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">cord</text>
+<rect x="300" y="427" width="130" height="66" rx="10" fill="#f3efe2" stroke="#777" stroke-width="3"/>
+<text x="365" y="470" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">5 A fuse</text>
+<rect x="475" y="427" width="125" height="66" rx="9" fill="#151515" stroke="#8a8a8a" stroke-width="2"/>
+<text x="537.5" y="469" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">Switch</text>
+<rect x="1050" y="110" width="410" height="290" rx="14" fill="#1f4a35" stroke="#222" stroke-width="3"/>
+<text x="1078" y="152" font-size="28" text-anchor="start" font-weight="bold" fill="#fff">PDU Board 1</text>
+<path d="M945,270 H1090" fill="none" stroke="#222" stroke-width="15" stroke-linejoin="round"/>
+<path d="M945,270 H1090" fill="none" stroke="#ffc400" stroke-width="10" stroke-linejoin="round"/>
+<path d="M1430,190 H1090 V350 H1430" fill="none" stroke="#222" stroke-width="15" stroke-linejoin="round"/>
+<path d="M1430,190 H1090 V350 H1430" fill="none" stroke="#ffc400" stroke-width="10" stroke-linejoin="round"/>
+<rect x="1130" y="167" width="100" height="46" rx="9" fill="#f3efe2" stroke="#777" stroke-width="3"/>
+<text x="1180" y="199" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">Fuse</text>
+<rect x="1270" y="161" width="115" height="58" rx="9" fill="#151515" stroke="#8a8a8a" stroke-width="2"/>
+<text x="1327.5" y="199" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">Switch</text>
+<rect x="1425" y="154" width="95" height="72" rx="10" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="1472" cy="190" r="23" fill="#0d0d0d" stroke="#1f6fe5" stroke-width="6"/><circle cx="1472" cy="190" r="8" fill="#ffc400"/>
+<text x="1538" y="200" font-size="28" text-anchor="start" font-weight="bold" fill="#222">Output 1</text>
+<path d="M1090,270 H1430" fill="none" stroke="#222" stroke-width="15" stroke-linejoin="round"/>
+<path d="M1090,270 H1430" fill="none" stroke="#ffc400" stroke-width="10" stroke-linejoin="round"/>
+<rect x="1130" y="247" width="100" height="46" rx="9" fill="#f3efe2" stroke="#777" stroke-width="3"/>
+<text x="1180" y="279" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">Fuse</text>
+<rect x="1270" y="241" width="115" height="58" rx="9" fill="#151515" stroke="#8a8a8a" stroke-width="2"/>
+<text x="1327.5" y="279" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">Switch</text>
+<rect x="1425" y="234" width="95" height="72" rx="10" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="1472" cy="270" r="23" fill="#0d0d0d" stroke="#1f6fe5" stroke-width="6"/><circle cx="1472" cy="270" r="8" fill="#ffc400"/>
+<text x="1538" y="280" font-size="28" text-anchor="start" font-weight="bold" fill="#222">Output 2</text>
+<rect x="1130" y="327" width="100" height="46" rx="9" fill="#f3efe2" stroke="#777" stroke-width="3"/>
+<text x="1180" y="359" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">Fuse</text>
+<rect x="1270" y="321" width="115" height="58" rx="9" fill="#151515" stroke="#8a8a8a" stroke-width="2"/>
+<text x="1327.5" y="359" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">Switch</text>
+<rect x="1425" y="314" width="95" height="72" rx="10" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="1472" cy="350" r="23" fill="#0d0d0d" stroke="#1f6fe5" stroke-width="6"/><circle cx="1472" cy="350" r="8" fill="#ffc400"/>
+<text x="1538" y="360" font-size="28" text-anchor="start" font-weight="bold" fill="#222">Output 3</text>
+<circle cx="1090" cy="270" r="11" fill="#ffc400" stroke="#222" stroke-width="3"/>
+<rect x="745" y="175" width="200" height="190" rx="14" fill="#8b9096" stroke="#222" stroke-width="3"/>
+<text x="845" y="238" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">Power</text>
+<text x="845" y="273" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">Supply 1</text>
+<text x="845" y="318" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">5 or 12 V DC</text>
+<circle cx="745" cy="270" r="13" fill="#e00000" stroke="#222" stroke-width="3"/>
+<circle cx="945" cy="270" r="13" fill="#ffc400" stroke="#222" stroke-width="3"/>
+<rect x="1050" y="490" width="410" height="290" rx="14" fill="#1f4a35" stroke="#222" stroke-width="3"/>
+<text x="1078" y="532" font-size="28" text-anchor="start" font-weight="bold" fill="#fff">PDU Board 2</text>
+<path d="M945,650 H1090" fill="none" stroke="#222" stroke-width="15" stroke-linejoin="round"/>
+<path d="M945,650 H1090" fill="none" stroke="#ffc400" stroke-width="10" stroke-linejoin="round"/>
+<path d="M1430,570 H1090 V730 H1430" fill="none" stroke="#222" stroke-width="15" stroke-linejoin="round"/>
+<path d="M1430,570 H1090 V730 H1430" fill="none" stroke="#ffc400" stroke-width="10" stroke-linejoin="round"/>
+<rect x="1130" y="547" width="100" height="46" rx="9" fill="#f3efe2" stroke="#777" stroke-width="3"/>
+<text x="1180" y="579" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">Fuse</text>
+<rect x="1270" y="541" width="115" height="58" rx="9" fill="#151515" stroke="#8a8a8a" stroke-width="2"/>
+<text x="1327.5" y="579" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">Switch</text>
+<rect x="1425" y="534" width="95" height="72" rx="10" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="1472" cy="570" r="23" fill="#0d0d0d" stroke="#1f6fe5" stroke-width="6"/><circle cx="1472" cy="570" r="8" fill="#ffc400"/>
+<text x="1538" y="580" font-size="28" text-anchor="start" font-weight="bold" fill="#222">Output 1</text>
+<path d="M1090,650 H1430" fill="none" stroke="#222" stroke-width="15" stroke-linejoin="round"/>
+<path d="M1090,650 H1430" fill="none" stroke="#ffc400" stroke-width="10" stroke-linejoin="round"/>
+<rect x="1130" y="627" width="100" height="46" rx="9" fill="#f3efe2" stroke="#777" stroke-width="3"/>
+<text x="1180" y="659" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">Fuse</text>
+<rect x="1270" y="621" width="115" height="58" rx="9" fill="#151515" stroke="#8a8a8a" stroke-width="2"/>
+<text x="1327.5" y="659" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">Switch</text>
+<rect x="1425" y="614" width="95" height="72" rx="10" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="1472" cy="650" r="23" fill="#0d0d0d" stroke="#1f6fe5" stroke-width="6"/><circle cx="1472" cy="650" r="8" fill="#ffc400"/>
+<text x="1538" y="660" font-size="28" text-anchor="start" font-weight="bold" fill="#222">Output 2</text>
+<rect x="1130" y="707" width="100" height="46" rx="9" fill="#f3efe2" stroke="#777" stroke-width="3"/>
+<text x="1180" y="739" font-size="26" text-anchor="middle" font-weight="bold" fill="#222">Fuse</text>
+<rect x="1270" y="701" width="115" height="58" rx="9" fill="#151515" stroke="#8a8a8a" stroke-width="2"/>
+<text x="1327.5" y="739" font-size="26" text-anchor="middle" font-weight="bold" fill="#fff">Switch</text>
+<rect x="1425" y="694" width="95" height="72" rx="10" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="1472" cy="730" r="23" fill="#0d0d0d" stroke="#1f6fe5" stroke-width="6"/><circle cx="1472" cy="730" r="8" fill="#ffc400"/>
+<text x="1538" y="740" font-size="28" text-anchor="start" font-weight="bold" fill="#222">Output 3</text>
+<circle cx="1090" cy="650" r="11" fill="#ffc400" stroke="#222" stroke-width="3"/>
+<rect x="745" y="555" width="200" height="190" rx="14" fill="#8b9096" stroke="#222" stroke-width="3"/>
+<text x="845" y="618" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">Power</text>
+<text x="845" y="653" font-size="28" text-anchor="middle" font-weight="bold" fill="#222">Supply 2</text>
+<text x="845" y="698" font-size="24" text-anchor="middle" font-weight="bold" fill="#fff">5 or 12 V DC</text>
+<circle cx="745" cy="650" r="13" fill="#e00000" stroke="#222" stroke-width="3"/>
+<circle cx="945" cy="650" r="13" fill="#ffc400" stroke="#222" stroke-width="3"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyMmJlMGNiNi01MmQzLTQ5YzktOGFmZS04MmUxN2JhMTcyMWEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIF1euPRPovfjWJshP0r5fcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxODNmZDQyZS1kYWUzLTQyNTEtYTEyMS1lNDc1YjdkZDAyMjhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo1+hHEQC9/HBt/hEVTYmJZgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggWeRHgBJL8bhVwT0vcPki78cDJxtjcblSoqzA9VQ/vCikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJYjTDd9gHoXfDKJB4T2owYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEbMpaeB4Aia3xxOpiw+cGGslpW/WKTUh6uMx/50xUtAZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSV2Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjIyYmUwY2I2LTUyZDMtNDljOS04YWZlLTgyZTE3YmExNzIxYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjcwOTFjM2E0LTI5MTMtNDkxZC1hMDJlLWYwN2I0NTE1MDM1NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBZ5EeAEkvxuFXBPS9w+SLvxwMnG2NxuVKirMD1VD+8KKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggNu3yn7UCx0PbYVYyBTCnD/TEPMSLL0MfTvN0mGYjiiuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg/r4/nRYASYt4TW/6gvo1DgB1KprA9OZCQrmzGCwyJmt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMu2DOo5wsK2QJs5x/AHQhKMDtrVQNM6lRfCoRD4m+E/qYv0zSlmqVFGWNLw05PVSHFvbe95oMs6Rxhr7CTpX0A=</c2pa:manifest></metadata></svg>
